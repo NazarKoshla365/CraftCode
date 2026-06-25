@@ -1,0 +1,8 @@
+{
+  "name": "CraftCode",
+  "id": "2ff294eb-178b-4124-a347-5ce29e7a98b6",
+  "api": "1.0.0",
+  "main": "dist/code.js",
+  "ui": "dist/index.html",
+  "editorType": ["figma"]
+}
